@@ -1,0 +1,14 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "code",
+    "modid": "ambientsbird",
+    "name": "AmbientsBird",
+    "authors": [
+        "Cicaskokusz"
+    ],
+    "description": "ambient bird sounds",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.21.0"  
+    }
+}   

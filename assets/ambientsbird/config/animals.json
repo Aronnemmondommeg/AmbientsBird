@@ -1,0 +1,2283 @@
+[
+  {
+    "name": "OriolusOriolus",
+    "summerClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.4,
+      "Mediterranean": 0.3
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.2,
+      "TemperateWarm": 0.3,
+      "TropicalForest": 0.3
+    },
+    "sounds": [
+      {
+        "path": "sounds/oriolusoriolus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "sounds/oriolusoriolus2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+
+  {
+    "name": "StrixAluco",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.1,
+      "TemperateCold": 0.2,
+      "Taiga": 0.2
+
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.1,
+      "TemperateCold": 0.2,
+      "Taiga": 0.2
+    },
+    "sounds": [
+      {
+        "path": "sounds/strixaluco.ogg",
+        "weight": 0.7
+      },
+      {
+        "path": "sounds/strixaluco2.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "sounds/strixaluco3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "sounds/strixaluco4.ogg",
+        "weight": 0.3
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "BuboScandiacus",
+    "summerClimatePreference": {
+      "Arctic": 0.1,
+      "Taiga": 0.2,
+      "Tundra": 0.3
+
+    },
+    "winterClimatePreference": {
+      "Tundra": 0.2,
+      "Taiga": 0.3
+
+    },
+    "sounds": [
+      {
+        "path": "sounds/buboscandiacus.ogg"
+      },
+      {
+        "path": "sounds/buboscandiacus2.ogg",
+        "weight": 0.5
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "LagopusLagopus",
+    "summerClimatePreference": {
+      "Arctic": 0.1,
+      "Taiga": 0.1,
+      "Tundra":  0.2
+
+    },
+    "winterClimatePreference": {
+      "Tundra":  0.1,
+      "Taiga": 0.1
+
+    },
+    "sounds": [
+      {
+        "path": "lagopuslagopus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "lagopuslagopus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "lagopuslagopus3.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "plectrophenaxnivalis",
+    "summerClimatePreference": {
+      "Tundra": 0.3 
+
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2
+
+    },
+    "sounds": [
+      {
+        "path": "plectrophenaxnivalis.ogg",
+        "weight": 0.7
+      },
+      {
+        "path": "plectrophenaxnivalis2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CalcariusLapponicus",
+    "summerClimatePreference": {
+      "Tundra": 0.3
+
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.2,
+      "Grassland": 0.3
+
+    },
+    "sounds": [
+      {
+        "path": "calcariuslapponicus.ogg",
+        "weight": 0.7
+      },
+      {
+        "path": "calcariuslapponicus2.ogg",
+        "weight": 0.6
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "StercorariusLongicaudus",
+    "summerClimatePreference": {
+     "Tundra": 0.2
+    },
+    "winterClimatePreference": {
+      "Tundra": 0.2
+    },
+    "sounds": [
+      {
+        "path": "stercorariuslongicaudus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "stercorariuslongicaudus2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PicoidesTridactylus",
+    "summerClimatePreference": {
+      "Taiga": 0.3,
+      "TemperateCold": 0.2
+      
+
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.3,
+      "TemperateCold": 0.2
+
+    },
+    "sounds": [
+      {
+        "path": "picoidestridactylus.ogg",
+        "weight": 0.3
+      },
+      {
+        "path": "picoidestridactylus2.ogg",
+        "weight": 0.7
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CatharusGuttatus",
+    "summerClimatePreference":
+    {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2,
+      "ColdDesert": 0.3
+
+    },
+    "winterClimatePreference":
+    {
+      "TemperateWarm": 0.2,
+      "Mediterranean": 0.2,
+      "TemperateCold": 0.1
+    },
+    "sounds": [
+      {
+        "path": "gatharusguttatus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "gatharusguttatus2.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "gatharusguttatus3.ogg",
+        "weight": 0.5
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "IxoreusNaevius",
+    "summerClimatePreference": 
+    {
+      "Taiga": 0.3,
+      "TemperateCold": 0.2
+
+    },
+    "winterClimatePreference": 
+    {
+      "TemperateCold": 0.3
+
+    },
+    "sounds": [
+      {
+        "path": "ixoreusnaevius.ogg",
+        "weight": 1
+      },
+      {
+        "path": "ixoreusnaevius2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "ixoreusnaevius3.ogg",
+        "weight": 0.4
+
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "ZonotrichiaAlbicollis",
+    "summerClimatePreference": {
+      "Taiga": 0.4
+    },
+
+    "winterClimatePreference": {
+      "TemperateCold": 0.4,
+      "TemperateWarm": 0.2
+    },
+    "sounds": [
+      {
+        "path": "zonotrichiaalbicollis.ogg",
+        "weight": 1
+      },
+      {
+        "path": "zonotrichiaalbicollis2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "zonotrichiaalbicollis3.ogg",
+        "weight": 0.5
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "DryocopusMartius",
+    "summerClimatePreference":
+    {
+      "TemperateWarm": 0.1,
+      "TemperateCold": 0.2,
+      "Taiga": 0.3
+
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.1,
+      "TemperateCold": 0.2,
+      "Taiga": 0.3
+    },
+    "sounds": [
+      {
+        "path": "dryocopusmartius.ogg",
+        "weight": 0.3
+      },
+      {
+        "path": "dryocopusmartius2.ogg",
+        "weight": 0.3
+      },
+      {
+        "path": "dryocopusmartius3.ogg",
+        "weight": 0.4
+      },
+      {
+        "path": "dryocopusmartius4.ogg",
+        "weight": 0.7
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AegoliusFunereus",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.1
+
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.1
+    },
+    "sounds": [
+      {
+        "path": "aegoliusfunereus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "aegoliusfunereus2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "StrixNebulosa",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.3,
+      "TemperateCold": 0.3
+    },
+    "sounds": [
+      {
+        "path": "strixnebulosa.ogg",
+        "weight": 1
+      },
+      {
+        "path": "strixnebulosa2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "PinicolaEnucleator",
+    "summerClimatePreference": {
+      "Taiga": 0.3,
+      "TemperateCold": 0.1
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.1
+    },
+    "sounds": [
+      {
+        "path": "pinicolaenucleator.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pinicolaenucleator2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "LoxiaCurvirostra",
+    "summerClimatePreference": {
+      "Taiga": 0.4,
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.1
+
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.4,
+      "Mediterranean": 0.1
+    },
+    "sounds": [
+      {
+        "path": "loxiacurvirostra.ogg ",
+        "weight": 1
+      },
+      {
+        "path": "loxiacurvirostra2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "loxiacurvirostra3.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PerisoreusCanadensis",
+    "summerClimatePreference": {
+      "Taiga": 0.2
+
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.2
+
+    },
+    "sounds": [
+      {
+        "path": "perisoreuscanadensis.ogg",
+        "weight": 1
+      },
+      {
+        "path": "perisoreuscanadensis2.ogg",
+        "weight": 0.3
+      },
+      {
+        "path": "perisoreuscanadensis3.ogg",
+        "weight": 0.7
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "ParkesiaNoveboracensis",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "Tundra": 0.1,
+      "TemperateCold": 0.1
+
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.2,
+      "Savannah": 0.3
+
+    },
+    "sounds": [
+      {
+        "path": "parkesianoveboracensis.ogg",
+        "weight": 0.3
+      },
+      {
+        "path": "parkesianoveboracensis2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CorthylioCalendula",
+    "summerClimatePreference": {
+      "Taiga": 0.3,
+      "ColdDesert": 0.2
+
+    },
+    "winterClimatePreference": {
+      "HotDesert" : 0.05,
+      "TemperateWarm": 0.2,
+      "Mediterranean": 0.1,
+      "TemperateCold": 0.2
+    },
+    "sounds": [
+      {
+        "path": "corthyliocalendula.ogg",
+        "weight": 0.7
+      },
+      {
+        "path": "corthyliocalendula2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CatharusUstulatus",
+    "summerClimatePreference": {
+      "Taiga": 0.3,
+      "TemperateCold": 0.1
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.2
+    },
+    "sounds": [
+      {
+        "path": "catharusustulatus.ogg",
+        "weight": 0.3
+      },
+      {
+        "path": "catharusustulatus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "catharusustulatus3.ogg",
+        "weight": 0.7
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "BombycillaGarrulus",
+    "summerClimatePreference": {
+      "Taiga": 0.2
+
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.1
+    },
+    "sounds": [
+      {
+        "path": "bombycillagarrulus.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "bombycillagarrulus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "bombycillagarrulus3.ogg",
+        "weight": 0.3
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PyrrhulaPyrrhula",
+    "summerClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.2,
+      "Taiga": 0.1
+
+
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.2,
+      "Mediterranean": 0.1
+    },
+    "sounds": [
+      {
+        "path": "pyrrhulapyrrhula.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pyrrhulapyrrhula2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "NucifragaCaryocatactes",
+    "summerClimatePreference": {
+      "Taiga": 0.1
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.1
+    },
+    "sounds": [
+      {
+        "path": "nucifragacaryocatactes.ogg",
+        "weight": 1
+      }
+      
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PoecileHudsonicus",
+    "summerClimatePreference": {
+      "Taiga": 0.3
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.3
+    },
+    "sounds": [
+      {
+        "path": "poecilehudsonicus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "poecilehudsonicus2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AegoliusAcadicus",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.1
+
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.1,
+      "Mediterranean": 0.05
+    },
+    "sounds": [
+      {
+        "path": "aegoliusacadicus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "aegoliusacadicus2.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "aegoliusacadicus3.ogg",
+        "weight": 0.3
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "LusciniaMegarhynchos",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.4,
+      "Mediterranean": 0.3
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3,
+      "TropicalForest": 0.2
+    },
+    "sounds": [
+      {
+        "path": "lusciniamegarhynchos.ogg",
+        "weight": 1
+      },
+      {
+        "path": "lusciniamegarhynchos2.ogg",
+        "weight": 0.7
+      },
+      {
+        "path": "lusciniamegarhynchos3.ogg",
+        "weight": 0.4
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "HylocichlaMustelina",
+    "summerClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.1
+    },
+    "winterClimatePreference": {
+      "Mediterranean": 0.3,
+      "TropicalForest": 0.2
+    },
+    "sounds": [
+      {
+        "path": "hylocichlamustelina.ogg",
+        "weight": 0.4
+      },
+      {
+        "path": "hylocichlamustelina2.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "hylocichlamustelina3.ogg",
+        "weight": 0.8
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "TurdusMerula",
+    "summerClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+    },
+    "sounds": [
+      {
+        "path": "turdusmerula.ogg",
+        "weight": 1
+      },
+      {
+        "path": "turdusmerula2.ogg",
+        "weight": 0.8
+      },
+      {
+        "path": "turdusmerula3.ogg",
+        "weight": 0.9
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "LophophanesCristatus",
+    "summerClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.4
+
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.4
+    },
+    "sounds": [
+      {
+        "path": "lophophanescristatus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "lophophanescristatus2.ogg"
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "ErithacusRubecula",
+    "summerClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+    },
+    "sounds": [
+      {
+        "path": "erithacusrubecula.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "erithacusrubecula2.ogg",
+        "weight": 0.8
+      },
+      {
+        "path": "erithacusrubecula3.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "erithacusrubecula4.ogg",
+        "weight": 0.4
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "TroglodytesTroglodytes",
+    "summerClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+    },
+    "sounds": [
+      {
+        "path": "troglodytestroglodytes.ogg",
+        "weight": 1
+      }
+      
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "BuboBubo",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2,
+      "Mediterranean": 0.2
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2,
+      "Mediterranean": 0.2
+    },
+    "sounds": [
+      {
+        "path": "bubobubo.ogg",
+        "weight": 1
+      }
+     
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "CardinalisCardinalis",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3,
+      "TemperateCold": 0.2
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3,
+      "TemperateCold": 0.2
+    },
+    "sounds": [
+      {
+        "path": "cardinaliscardinalis.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cardinaliscardinalis2.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CuculusCanorus",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.2,
+      "Mediterranean": 0.2
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.1,
+      "TropicalForest": 0.1
+    },
+    "sounds": [
+      {
+        "path": "cuculuscanorus.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "cuculuscanorus2.ogg",
+        "weight": 0.2
+      },
+      {
+        "path": "cuculuscanorus3.ogg",
+        "weight": 0.7
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PhylloscopusCollybita",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.4,
+      "TemperateWarm": 0.3
+    },
+    "winterClimatePreference": {
+      "Mediterranean": 0.2,
+      "Savannah": 0.2
+    },
+    "sounds": [
+      {
+        "path": "phylloscopuscollybita.ogg",
+        "weight": 1
+      },
+      {
+        "path": "phylloscopuscollybita2.ogg"
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "IcteriaVirens",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.3,
+      "TemperateCold": 0.1,
+      "Mediterranean": 0.2,
+      "HotDesert" : 0.05,
+      "ColdDesert": 0.1
+
+
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.2,
+      "Savannah": 0.2,
+      "HotDesert" : 0.05
+    },
+    "sounds": [
+      {
+        "path": "icteriavirens.ogg",
+        "weight": 1
+      },
+      {
+        "path": "icteriavirens2.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "icteriavirens3.ogg",
+        "weight": 0.8
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "SylviaAtricapilla",
+    "summerClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+      
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3,
+      "Savannah": 0.2,
+      "ColdDesert" :  0.1
+    },
+    "sounds": [
+      {
+        "path": "sylviaatricapilla.ogg",
+        "weight": 1
+      },
+      {
+        "path": "sylviaatricapilla2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "sylviaatricapilla3.ogg",
+        "weight": 0.3
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "FringillaCoelebs",
+    "summerClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.3,
+      "Mediterranean" :  0.3
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.3
+    },
+    "sounds": [
+      {
+        "path": "fringillacoelebs.ogg",
+        "weight": 0.7
+      },
+      {
+        "path": "fringillacoelebs2.ogg",
+        "weight": 0.4
+      },
+      {
+        "path": "fringillacoelebs3.ogg",
+        "weight" :  0.5
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CyanistesCaeruleus",
+    "summerClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.3,
+      "Mediterranean" :  0.2
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.3,
+      "TemperateWarm": 0.3,
+      "Mediterranean": 0.2
+    },
+    "sounds": [
+      {
+        "path": "cyanistescaeruleus.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "cyanistescaeruleus2.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "cyanistescaeruleus3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cyanistescaeruleus4.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "DendrocoposMajor",
+    "summerClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.2,
+      "Mediterranean" :  0.1
+    },
+    "winterClimatePreference": {
+      "Taiga": 0.2,
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.2,
+      "Mediterranean": 0.1
+    },
+    "sounds": [
+      {
+        "path": "dendrocoposmajor.ogg",
+        "weight": 1
+      },
+      {
+        "path": "dendrocoposmajor2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "dendrocoposmajor3.ogg",
+        "weight" :  0.2
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "UpupaEpops",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.1,
+      "Mediterranean": 0.2,
+      "Savannah": 0.3,
+      "HotDesert" : 0.05,
+      "Grassland" :  0.3
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3,
+      "HotDesert" : 0.05,
+     
+      "Grassland" :  0.3
+
+    },
+    "sounds": [
+      {
+        "path": "upupaepops.ogg",
+        "weight": 1
+      },
+      {
+        "path": "upupaepops2.ogg",
+        "weight" :  0.7
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "MeropsApiaster",
+    "summerClimatePreference": {
+      "Grassland": 0.2,
+      "HotDesert" : 0.05,
+      "ColdDesert" :  0.1
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.2,
+      "Grassland" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "meropsapiaster.ogg",
+        "weight": 1
+      },
+      {
+        "path": "meropsapiaster2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "meropsapiaster3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "meropsapiaster4.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CurrucaMelanocephala",
+    "summerClimatePreference": {
+      "Mediterranean": 0.3
+    
+    },
+    "winterClimatePreference": {
+      "Mediterranean" :  0.3
+
+    },
+    "sounds": [
+      {
+        "path": "currucamelanocephala.ogg",
+        "weight": 1
+      },
+      {
+        "path": "currucamelanocephala2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "currucamelanocephala3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "GaleridaCristata",
+    "summerClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.1,
+      "Mediterranean": 0.2,
+      "Grassland": 0.3,
+      "Savannah": 0.2,
+      "HotDesert" : 0.05,
+      "ColdDesert" :  0.2
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.1,
+      "Mediterranean": 0.2,
+      "Grassland": 0.3,
+      "Savannah": 0.2,
+      "HotDesert" : 0.05,
+      "ColdDesert": 0.2
+    },
+    "sounds": [
+      {
+        "path": "galeridacristata.ogg",
+        "weight": 1
+      },
+      {
+        "path": "galeridacristata2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "galeridacristata3.ogg",
+        "weight" :  1
+      },
+      {
+        "path": "galeridacristata4.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "EmberizaCalandra",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.1,
+      "Grassland": 0.2,
+      "Mediterranean": 0.3,
+      "TemperateCold" :  0.1
+    },
+    "winterClimatePreference": {
+      "TemperateWarm": 0.1,
+      "Grassland": 0.2,
+      "Mediterranean": 0.3
+    },
+    "sounds": [
+      {
+        "path": "emberizacalandra.ogg",
+        "weight": 1
+      },
+      {
+        "path": "emberizacalandra2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "emberizacalandra3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AtheneNoctua",
+    "summerClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.2,
+      "Mediterranean": 0.2,
+      "ColdDesert": 0.1,
+      "HotDesert" : 0.05
+    },
+    "winterClimatePreference": {
+      "TemperateCold": 0.2,
+      "TemperateWarm": 0.2,
+      "Mediterranean": 0.2,
+      "ColdDesert": 0.1,
+      "HotDesert" : 0.05
+    },
+    "sounds": [
+      {
+        "path": "athenenoctua.ogg",
+        "weight": 1
+      },
+      {
+        "path": "athenenoctua2.ogg",
+        "weight" :  1
+      },
+      {
+        "path": "athenenoctua3.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "athenenoctua4.ogg",
+        "weight" :  0.5
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "CoraciasGarrulus",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.1,
+      "Grassland": 0.3
+
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3,
+      "Grassland" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "coraciasgarrulus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "coraciasgarrulus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "coraciasgarrulus3.ogg",
+        "weight" : 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CisticolaJuncidis",
+    "summerClimatePreference": {
+      "Mediterranean": 0.2,
+      "Grassland": 0.2,
+      "TropicalForest": 0.2,
+      "Savannah" : 0.2
+    },
+    "winterClimatePreference": {
+      "Mediterranean": 0.2,
+      "Grassland": 0.2,
+      "TropicalForest": 0.2,
+      "Savannah": 0.2
+    },
+    "sounds": [
+      {
+        "path": "cisticolajuncidis.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cisticolajuncidis2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CercotrichasGalactotes",
+    "summerClimatePreference": {
+      "Mediterranean": 0.3,
+      "Grassland": 0.2,
+      "HotDesert" : 0.05
+    },
+    "winterClimatePreference": {
+      "HotDesert" : 0.05,
+      "Savannah": 0.2,
+      "Grassland" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "cercotrichasgalactotes.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "cercotrichasgalactotes2.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "cercotrichasgalactotes3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cercotrichasgalactotes4.ogg",
+        "weight" :  1
+      }
+       
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "SaxicolaRubicola",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.2,
+      "Mediterranean" :  0.3
+    },
+    "winterClimatePreference": {
+      "Mediterranean": 0.3,
+      "TemperateWarm": 0.1,
+      "HotDesert" : 0.05
+    },
+    "sounds": [
+      {
+        "path": "saxicolarubicola.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "saxicolarubicola2.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "saxicolarubicola3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "saxicolarubicola4.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CurrucaIberiae",
+    "summerClimatePreference": {
+      "Mediterranean": 0.3,
+      "HotDesert" : 0.05
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3,
+      "HotDesert" : 0.05
+    },
+    "sounds": [
+      {
+        "path": "currucaiberiae.ogg",
+        "weight": 1
+      },
+      {
+        "path": "currucaiberiae2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AlaudaArvensis",
+    "summerClimatePreference": {
+      "Grassland": 0.4,
+      "Mediterranean" :  0.2
+    },
+    "winterClimatePreference": {
+      "Grassland": 0.3,
+      "Mediterranean": 0.2,
+      "HotDesert" : 0.05
+    },
+    "sounds": [
+      {
+        "path": "alaudaarvensis.ogg",
+        "weight": 0.2
+      },
+      {
+        "path": "alaudaarvensis2.ogg",
+        "weight": 0.2
+      },
+      {
+        "path": "alaudaarvensis3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "SturnellaMagna",
+    "summerClimatePreference": {
+      "Grassland": 0.4,
+      "Savannah" :  0.3
+    },
+    "winterClimatePreference": {
+      "Grassland": 0.3,
+      "Savannah" :  0.3
+    },
+    "sounds": [
+      {
+        "path": "sturnellamagna.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "sturnellamagna2.ogg",
+        "weight" :  1
+      },
+      {
+        "path": "sturnellamagna3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AmmodramusSavannarum",
+    "summerClimatePreference": {
+      "Grassland": 0.3
+      
+    },
+    "winterClimatePreference": {
+      "Savannah" :  0.3
+    },
+    "sounds": [
+      {
+        "path": "ammodramussavannarum.ogg",
+        "weight": 1
+      },
+      {
+        "path": "ammodramussavannarum2.ogg",
+        "weight": 0.6
+      },
+      {
+        "path": "ammodramussavannarum3.ogg",
+        "weight" :  1
+      }
+  
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "MelanocoryphaCalandra",
+    "summerClimatePreference": {
+      "Grassland": 0.3,
+      "Mediterranean": 0.1
+
+    },
+    "winterClimatePreference": {
+      "Grassland": 0.3,
+      "Mediterranean" :  0.1
+        
+    },
+    "sounds": [
+      {
+        "path": "melanocoryphacalandra.ogg",
+        "weight": 1
+      },
+      {
+        "path": "melanocoryphacalandra2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "melanocoryphacalandra3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "melanocoryphacalandra4.ogg",
+        "weight": 1
+      },
+      {
+        "path": "melanocoryphacalandra5.ogg",
+        "weight" :  1
+      }
+  
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AnthusCampestris",
+    "summerClimatePreference": {
+      "Grassland": 0.3,
+      "Mediterranean": 0.2,
+      "ColdDesert" :  0.3
+    },
+    "winterClimatePreference": {
+      "HotDesert": 0.2,
+      "Savannah" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "anthuscampestris.ogg",
+        "weight": 1
+      },
+      {
+        "path": "anthuscampestris2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "LipaugusVociferans",
+    "summerClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.1
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "lipaugusvociferans.ogg",
+        "weight": 1
+      },
+      {
+        "path": "lipaugusvociferans2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "lipaugusvociferans3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "RamphastosToco",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "ramphastostoco.ogg",
+        "weight": 1
+      },
+      {
+        "path": "ramphastostoco2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "ramphastostoco3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AraMacao",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "aramacao.ogg",
+        "weight": 1
+      },
+      {
+        "path": "aramacao2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "aramacao3.ogg",
+        "weight" :  0.6
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "BaryphthengusMartii",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "baryphthengusmartii.ogg",
+        "weight": 1
+      },
+      {
+        "path": "baryphthengusmartii2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "ScythropsNovaehollandiae",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.2
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "scythropsnovaehollandiae",
+        "weight": 1
+      }
+      
+      
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "EudynamysScolopaceus",
+    "summerClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.1
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "eudynamysscolopaceus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "eudynamysscolopaceus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "eudynamysscolopaceus3.ogg",
+        "weight" :  0.8
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "HydrornisIrena",
+    "summerClimatePreference": {
+      "TropicalForest": 0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "hydrornisirena.ogg",
+        "weight": 1
+      },
+      {
+        "path": "hydrornisirena2.ogg",
+        "weight" :  1
+      },
+      {
+        "path": "hydrornisirena3.ogg",
+        "weight" :  1
+      }
+  
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "ProcniasNudicollis",
+    "summerClimatePreference": {
+      "TropicalForest": 0.3
+      
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.3
+    },
+    "sounds": [
+      {
+        "path": "procniasnudicollis.ogg",
+        "weight": 1
+      },
+      {
+        "path": "procniasnudicollis2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "procniasnudicollis3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PulsatrixPerspicillata",
+    "summerClimatePreference": {
+      "TropicalForest": 0.3,
+      "Savannah" :  0.3
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.3,
+      "Savannah" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "pulsatrixperspicillata.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pulsatrixperspicillata2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pulsatrixperspicillata3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "MegascopsCholiba",
+    "summerClimatePreference": {
+      "TropicalForest": 0.3,
+      "Savannah": 0.3
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.3,
+      "Savannah": 0.2
+    },
+    "sounds": [
+      {
+        "path": "megascopscholiba.ogg",
+        "weight": 1
+      },
+      {
+        "path": "megascopscholiba2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "megascopscholiba3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "nocturnal"
+  },
+  {
+    "name": "MomotusCoeruliceps",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.3
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.3
+    },
+    "sounds": [
+      {
+        "path": "momotuscoeruliceps.ogg",
+        "weight": 1
+      },
+      {
+        "path": "momotuscoeruliceps2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CyphorhinusArada",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "cyphorhinusarada.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cyphorhinusarada2.ogg",
+        "weight" :  1
+      },
+      {
+        "path": "cyphorhinusarada3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "TroglodytesAedon",
+    "summerClimatePreference": {
+      "TemperateWarm": 0.2,
+      "TemperateCold": 0.2,
+      "Mediterranean": 0.2,
+      "HotDesert": 0.05,
+      "TropicalForest": 0.4,
+      "Savannah" :  0.3
+    },
+    "winterClimatePreference": {
+      "Mediterranean": 0.2,
+      "HotDesert": 0.05,
+      "TropicalForest": 0.5,
+      "Savannah": 0.3
+    },
+    "sounds": [
+      {
+        "path": "troglodytesaedon.ogg",
+        "weight": 1
+      },
+      {
+        "path": "troglodytesaedon2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "troglodytesaedon3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "troglodytesaedon4.ogg",
+        "weight": 1
+      },
+      {
+        "path": "troglodytesaedon5.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "TyrannusMelancholicus",
+    "summerClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.1
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "tyrannusmelancholicus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "tyrannusmelancholicus2.ogg",
+        "weight" :  1
+      },
+      {
+        "path": "tyrannusmelancholicus3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "tyrannusmelancholicus4.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "MyiozetetesSimilis",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "myiozetetessimilis.ogg",
+        "weight": 0.5
+      },
+      {
+        "path": "myiozetetessimilis2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "myiozetetessimilis3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PitangusSulphuratus",
+    "summerClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.2
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.1
+    },
+    "sounds": [
+      {
+        "path": "pitangussulphuratus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pitangussulphuratus2.ogg",
+        "weight" :  1
+      },
+      {
+        "path": "pitangussulphuratus3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AmaziliaTzacatl",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.4
+    },
+    "sounds": [
+      {
+        "path": "amaziliatzacatl.ogg",
+        "weight": 1
+      },
+      {
+        "path": "amaziliatzacatl2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "TurdusGrayi",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "turdusgrayi.ogg",
+        "weight": 1
+      },
+      {
+        "path": "turdusgrayi2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "turdusgrayi3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "DivesDives",
+    "summerClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "winterClimatePreference": {
+      "TropicalForest" :  0.4
+    },
+    "sounds": [
+      {
+        "path": "divesdives.ogg",
+        "weight": 1
+      },
+      {
+        "path": "divesdives2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "divesdives3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CacomantisMerulinus",
+    "summerClimatePreference": {
+      "TropicalForest": 0.3,
+      "Savannah" :  0.2
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.3,
+      "Savannah": 0.2
+    },
+    "sounds": [
+      {
+        "path": "cacomantismerulinus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cacomantismerulinus2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "OriolusTraillii",
+    "summerClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.2
+    },
+    "winterClimatePreference": {
+      "TropicalForest": 0.4,
+      "Savannah" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "oriolustraillii.ogg",
+        "weight": 1
+      },
+      {
+        "path": "oriolustraillii2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "oriolustraillii3.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "TockusTeucomelas",
+    "summerClimatePreference": {
+      "Savannah" :  0.2
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3,
+      "HotDesert" : 0.05
+    },
+    "sounds": [
+      {
+        "path": "tockusleucomelas.ogg",
+        "weight": 1
+      },
+      {
+        "path": "tockusleucomelas2.ogg",
+        "weight" :  1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CentropusSuperciliosus",
+    "summerClimatePreference": {
+      "Savannah" :  0.3
+    },
+    "winterClimatePreference": {
+      "Savannah" :  0.3
+    },
+    "sounds": [
+      {
+        "path": "centropussuperciliosus.ogg",
+        "weight": 1
+      }
+      
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PycnonotusBarbatus",
+    "summerClimatePreference": {
+      "Savannah" :  0.3
+    },
+    "winterClimatePreference": {
+      "Savannah" :  0.3
+    },
+    "sounds": [
+      {
+        "path": "pycnonotusbarbatus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pycnonotusbarbatus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pycnonotusbarbatus3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "pycnonotusbarbatus4.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "PlocepasserMahali",
+    "summerClimatePreference": {
+      "Savannah": 0.3,
+      "HotDesert" : 0.05
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3,
+      "HotDesert" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "plocepassermahali.ogg",
+        "weight": 1
+      },
+      {
+        "path": "plocepassermahali2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "plocepassermahali3.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "ColiusStriatus",
+    "summerClimatePreference": {
+      "Savannah": 0.3
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3
+    },
+    "sounds": [
+      {
+        "path": "coliusstriatus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "coliusstriatus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "coliusstriatus3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "coliusstriatus4.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "LaniusCollaris",
+    "summerClimatePreference": {
+      "Savannah": 0.3,
+      "HotDesert" : 0.05
+    },
+    "winterClimatePreference": {
+      "Savannah": 0.3,
+      "HotDesert": 0.2
+    },
+    "sounds": [
+      {
+        "path": "laniuscollaris.ogg",
+        "weight": 1
+      },
+      {
+        "path": "laniuscollaris2.ogg",
+        "weight": 1
+      }
+      
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AgelaiusPhoeniceus",
+    "summerClimatePreference": {
+      "Wetland": 0.4,
+      "TemperateCold": 0.2,
+      "TemperateWarm" :  0.1
+    },
+    "winterClimatePreference": {
+      "Wetland": 0.4,
+      "TemperateWarm" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "agelaiusphoeniceus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "agelaiusphoeniceus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "agelaiusphoeniceus3.ogg",
+        "weight": 1
+      },
+      {
+        "path": "agelaiusphoeniceus4.ogg",
+        "weight": 1
+      },
+      {
+        "path": "agelaiusphoeniceus5.ogg",
+        "weight": 1
+      }
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CettiaCetti",
+    "summerClimatePreference": {
+      "Wetland" :  0.3
+    },
+    "winterClimatePreference": {
+      "Wetland" :  0.3
+    },
+    "sounds": [
+      {
+        "path": "cettiacetti.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cettiacetti2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "cettiacetti3.ogg",
+        "weight": 1
+      }
+      
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "AcrocephalusSchoenobaenus",
+    "summerClimatePreference": {
+      "Wetland": 0.3,
+      "TemperateCold" :  0.1
+    },
+    "winterClimatePreference": {
+      "Wetland": 0.3,
+      "Savannah": 0.1,
+      "TropicalForest" :  0.2
+    },
+    "sounds": [
+      {
+        "path": "acrocephalusschoenobaenus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "acrocephalusschoenobaenus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "acrocephalusschoenobaenus3.ogg",
+        "weight": 1
+      }
+      
+    ],
+    "behaviour": "diurnal"
+  },
+  {
+    "name": "CampylorhynchusBrunneicapillus",
+    "summerClimatePreference": {
+      "HotDesert" : 0.05,
+      "Mediterranean": 0.2
+    },
+    "winterClimatePreference": {
+      "HotDesert": 0.2,
+      "Mediterranean": 0.1
+    },
+    "sounds": [
+      {
+        "path": "campylorhynchusbrunneicapillus.ogg",
+        "weight": 1
+      },
+      {
+        "path": "campylorhynchusbrunneicapillus2.ogg",
+        "weight": 1
+      },
+      {
+        "path": "campylorhynchusbrunneicapillus3.ogg",
+        "weight": 1
+      }
+
+    ],
+    "behaviour": "diurnal"
+  }
+]
